@@ -7,9 +7,8 @@
   <meta name="description" content="How Failosaurus Rex collects, uses, and protects your information.">
   <meta name="theme-color" content="#110c08">
   <link rel="canonical" href="https://failosaurusrex.com/privacy.html">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap">
+  <link rel="preload" href="/fonts/bebas-neue-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -42,7 +41,7 @@
           <p class="section-label">Legal</p>
           <h1 class="section-heading">Privacy Policy</h1>
           <p class="legal-lede">This site is run by one person, and the list of people who read it is, in a very real sense, a list of people who trusted me with an inbox. This page explains exactly what I collect, why, who else touches it, and how to get it deleted. I've tried to write it the way I'd want to read it.</p>
-          <p class="legal-meta">Effective date: <time datetime="2026-10-07">October 7, 2026</time> &middot; Last updated: <time datetime="2026-10-07">October 7, 2026</time></p>
+          <p class="legal-meta">Effective date: <time datetime="2026-10-07">October 7, 2026</time> &middot; Last updated: <time datetime="2026-12-15">December 15, 2026</time></p>
 
           <div class="card legal-summary">
             <p class="eyebrow">Short version</p>
@@ -50,7 +49,7 @@
               <li><strong>I collect your email address</strong> when you sign up for the newsletter, plus a few technical details needed to run the list (when you signed up, and two random tokens for confirming and unsubscribing).</li>
               <li><strong>I never sell, rent or share your data</strong> for marketing, and I don't use it to train AI.</li>
               <li><strong>No analytics, no ad trackers, no tracking cookies.</strong> Visitors don't get cookies from this site at all.</li>
-              <li><strong>Two outside services see some data:</strong> my hosting and email provider (Hostinger) handles the database and the email delivery, and Google Fonts sees your IP address when a page loads, because the fonts are loaded from Google.</li>
+              <li><strong>One outside service sees some data:</strong> my hosting and email provider (Hostinger) handles the database and the email delivery (fonts are self-hosted, so your browser never contacts Google or any other font service).</li>
               <li><strong>Sign-up uses double opt-in</strong> and every newsletter has a one-click unsubscribe that deletes your address right away.</li>
               <li><strong>You can ask for access, correction or deletion</strong> any time at <a href="mailto:hello@failosaurusrex.com">hello@failosaurusrex.com</a>. I'll answer within 30 days.</li>
             </ul>
@@ -147,12 +146,6 @@
                     <td>As long as needed to deal with your message, then deleted on request or when no longer useful.</td>
                     <td>The mailbox for hello@failosaurusrex.com at our email provider.</td>
                   </tr>
-                  <tr>
-                    <th scope="row">Your IP address, sent to Google Fonts</th>
-                    <td>Your browser fetches our fonts from Google when a page loads. See <a href="#third-parties">third parties</a>.</td>
-                    <td>Controlled by Google, not us.</td>
-                    <td>Google's servers.</td>
-                  </tr>
                 </tbody>
               </table>
             </div>
@@ -190,11 +183,6 @@
                     <td>Keeping the sign-up form from being abused and the system working properly is in everyone's interest. The data involved is minimal and short-lived.</td>
                   </tr>
                   <tr>
-                    <th scope="row">Loading fonts from Google</th>
-                    <td>Legitimate interests (Art. 6(1)(f))</td>
-                    <td>Consistent typography. If you'd rather not, you can object (see <a href="#your-rights">Your rights</a>) or block requests to Google Fonts in your browser. The site falls back to your system fonts and still works.</td>
-                  </tr>
-                  <tr>
                     <th scope="row">Replying to your messages</th>
                     <td>Legitimate interests, or steps you asked us to take</td>
                     <td>You wrote to us; we write back.</td>
@@ -230,7 +218,7 @@
             <h2 id="cookies">Cookies &amp; local storage<a class="anchor" href="#cookies" aria-label="Link to this section"></a></h2>
             <p>This site does not set cookies for visitors, and its public pages do not use <code>localStorage</code>, <code>sessionStorage</code> or similar browser storage. We don't use analytics, advertising or social-media tracking scripts.</p>
             <p>There is one exception. The private admin area, which only the operator can use, sets a single session cookie (named <code>frx_admin</code>) so the operator stays logged in. It is strictly functional, holds no tracking information, and exists only if someone opens the admin login page. Normal visitors who never visit that page never receive it. Because it is essential to running a login, it needs no consent banner, and that is why this site doesn't have one.</p>
-            <p>Third-party requests (Google Fonts) are covered in the next section. Our site doesn't set cookies through them, though Google's own handling of requests is governed by Google's policies.</p>
+            <p>Fonts are served from this site itself, so no third-party requests are made for them.</p>
 
             <h2 id="third-parties">Third parties &amp; processors<a class="anchor" href="#third-parties" aria-label="Link to this section"></a></h2>
             <p>We don't sell or share your data with advertisers or data brokers. A small number of outside services are involved in making the site and newsletter work:</p>
@@ -244,11 +232,6 @@
                     <th scope="row">Hostinger (hosting, database, email)</th>
                     <td>Hosts the website files and the MySQL database, and operates the mail server (SMTP) through which confirmation emails and newsletters are sent. Acts as our processor.</td>
                     <td>Everything stored in the database, the content and recipient of every email sent through it, and standard web server logs.</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">Google Fonts (Google)</th>
-                    <td>Serves the typefaces used on every page (Bebas Neue and DM Sans) from fonts.googleapis.com and fonts.gstatic.com.</td>
-                    <td>Your IP address, browser and device information, and the page being loaded, because your browser contacts Google directly to fetch the fonts. This happens on most pages of the site, including this one. This is an honest trade-off: we haven't self-hosted the fonts. See <a href="https://policies.google.com/privacy" rel="noopener">Google's privacy policy</a>.</td>
                   </tr>
                   <tr>
                     <th scope="row">Your own email provider</th>
@@ -270,7 +253,7 @@
               <li><strong>Broadcast log:</strong> kept until the operator deletes it. It contains no content of your emails, and your address appears in it only if a delivery to you failed.</li>
               <li><strong>Emails you send us:</strong> kept as long as useful for the conversation; deleted on request.</li>
               <li><strong>Backups:</strong> our hosting provider may keep routine backups for a limited time. Deleted data can persist in those until they are overwritten, and we won't restore deleted subscribers from them.</li>
-              <li><strong>Hosting logs and Google Fonts requests:</strong> kept according to those providers' own policies.</li>
+              <li><strong>Hosting logs:</strong> kept according to the hosting provider's own policies.</li>
             </ul>
             <p>The public archive and RSS feed contain published newsletter issues and are kept indefinitely, since they are the publication itself.</p>
 
@@ -323,7 +306,7 @@
             <p>We don't track you, so there is no tracking for a "Do Not Track" or Global Privacy Control signal to switch off. We treat such signals as a reasonable request to keep doing that.</p>
 
             <h2 id="international-transfers">International transfers<a class="anchor" href="#international-transfers" aria-label="Link to this section"></a></h2>
-            <p>I operate from the United States. Our hosting and email provider runs data centres in several regions, and Google operates globally, so your data may be stored or processed in countries other than your own, including the United States, whose data protection laws may differ from those where you live.</p>
+            <p>I operate from the United States. Our hosting and email provider runs data centres in several regions, so your data may be stored or processed in countries other than your own, including the United States, whose data protection laws may differ from those where you live.</p>
             <p>Where you are in the EEA, UK or Switzerland, transfers happen on the basis of your consent when you sign up, and with providers that publish their own transfer safeguards. If you aren't comfortable with that, please don't subscribe, or ask us to delete your data. We're happy to give you more detail on request.</p>
 
             <h2 id="children">Children<a class="anchor" href="#children" aria-label="Link to this section"></a></h2>
@@ -355,7 +338,7 @@
             <p>For any privacy question, request or complaint, email <a href="mailto:hello@failosaurusrex.com">hello@failosaurusrex.com</a>. A real person reads it.</p>
             <p>Related: <a href="/terms.html">Terms of Service</a>.</p>
 
-            <p class="legal-end text-muted">Last updated <time datetime="2026-10-07">October 7, 2026</time>.</p>
+            <p class="legal-end text-muted">Last updated <time datetime="2026-12-15">December 15, 2026</time>.</p>
           </div>
         </div>
 
